@@ -42,8 +42,8 @@ PRD Drafter takes a rough problem brief and uses Claude to produce a structured 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/prd-drafter.git
-cd prd-drafter
+git clone https://github.com/anubhavlahoti/Agents.git
+cd Agents/prd-drafter
 ```
 
 ### 2. Install dependencies
@@ -111,9 +111,9 @@ The app listens on port 3000 by default.
 
 ## Deploy to Vercel (one-click)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/<your-username>/prd-drafter)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/anubhavlahoti/Agents/tree/main/prd-drafter)
 
-1. Click the button above (update the URL with your GitHub username first).
+1. Click the button above.
 2. In the Vercel dashboard, add the environment variable `ANTHROPIC_API_KEY` with your key.
 3. Deploy — Vercel handles the build automatically.
 
